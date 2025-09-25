@@ -7,7 +7,10 @@
     "build": "vue-cli-service build"
   },
   "dependencies": {
+    "@vant/area-data": "^2.1.0",
+    "colorui": "^1.0.0",
     "core-js": "^3.8.3",
+    "vant": "^4.9.21",
     "vue": "^3.2.13",
     "vue-router": "^4.0.3"
   },
